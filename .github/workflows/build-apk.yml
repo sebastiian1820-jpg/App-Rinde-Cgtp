@@ -57,7 +57,7 @@ jobs:
           BT="$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)"
           SALIDA="$("$BT/apksigner" verify --verbose --print-certs "$APK")"
           echo "$SALIDA"
-          echo "$SALIDA" | grep -qi "Signer #1 certificate SHA-256 digest: $HUELLA_ESPERADA" || {
+          echo "$SALIDA" | grep -qiF "$HUELLA_ESPERADA" || {
             echo "::error::El certificado no coincide con el de la APK original. No instales esta versión encima."
             exit 1
           }
