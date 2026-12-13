@@ -1,0 +1,33 @@
+RINDE 1.1 - FUENTES MODIFICADAS / PREVIA A COMPILACIÓN
+======================================================
+
+Este paquete contiene el proyecto Android Java/WebView con los módulos Rinde 1.1.
+No incluye APK compilado. Esta entrega es para revisar la implementación y sus
+pantallas antes de autorizar la compilación.
+
+COMPILACIÓN
+- Proyecto Gradle 8.9 / Android Gradle Plugin 8.7.3.
+- Abrir la carpeta Rinde-GitHub en Android Studio o usar el workflow GitHub Actions.
+- La APK de prueba DEBUG usa una clave de depuración. No se instalará como actualización
+  encima de una APK firmada con una clave distinta.
+
+DATOS Y FIRMA - LEER ANTES DE INSTALAR
+- Se conserva applicationId com.rinde.app y el origen local del WebView:
+  https://appassets.androidplatform.net/
+- Se conserva la clave localStorage histórica `rinde`.
+- El APK recibido está firmado con un certificado propio de Rinde. Este proyecto no
+  contiene su clave privada. Para actualizar sin desinstalar y conservar datos
+  automáticamente, se necesita recuperar el mismo keystore usado para firmar el APK.
+- Si no se recupera, exportá una copia desde Ajustes > Crear copia en la app anterior,
+  luego habrá que desinstalar para instalar la APK con firma nueva y restaurar la copia.
+  No desinstales antes de verificar que la copia quedó guardada fuera de la app.
+
+MÓDULOS
+- Cuentas separadas y resumen consolidado mensual.
+- Importación PDF/fotos con PDF.js/Tesseract.js, extracción automática y validación.
+- Inversiones con cotizaciones CoinGecko para BTC/ETH/SOL; acciones/ETF pendientes.
+- Promociones con enlaces oficiales y recordatorio semanal local; sin feed de ofertas
+  nuevas en tiempo real.
+- Temas, orden de pestañas e Inicio anclado.
+
+Para detalles, límites conocidos y verificaciones, leer IMPLEMENTACION-V1.1.md.

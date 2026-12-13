@@ -1,0 +1,10 @@
+.gradle/
+.idea/
+build/
+local.properties
+*.iml
+
+# La clave de firma NO se sube a ningún repositorio
+keystore.properties
+*.jks
+*.keystore
