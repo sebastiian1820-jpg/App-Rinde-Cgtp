@@ -1,0 +1,10 @@
+<resources>
+    <!-- Desde Android 8.1 la barra de navegación puede ser clara, como la barra inferior de la app -->
+    <style name="Tema.Rinde" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/fondo</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/blanco</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
